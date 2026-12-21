@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "ad": "Iced Latte",
+    "kategori": "Kahve",
+    "fiyat": 125,
+    "aciklama": "Buzlu espresso ve süt."
+  },
+  {
+    "id": 2,
+    "ad": "Americano",
+    "kategori": "Kahve",
+    "fiyat": 95,
+    "aciklama": "Espresso ve sıcak su."
+  },
+  {
+    "id": 3,
+    "ad": "Cappuccino",
+    "kategori": "Kahve",
+    "fiyat": 115,
+    "aciklama": "Espresso ve süt köpüğü."
+  },
+  {
+    "id": 4,
+    "ad": "Limonata",
+    "kategori": "İçecek",
+    "fiyat": 85,
+    "aciklama": "Ev yapımı limonata."
+  },
+  {
+    "id": 5,
+    "ad": "Milkshake",
+    "kategori": "İçecek",
+    "fiyat": 110,
+    "aciklama": "Çilekli soğuk içecek."
+  },
+  {
+    "id": 6,
+    "ad": "Brownie",
+    "kategori": "Tatlı",
+    "fiyat": 120,
+    "aciklama": "Çikolatalı brownie."
+  },
+  {
+    "id": 7,
+    "ad": "San Sebastian",
+    "kategori": "Tatlı",
+    "fiyat": 145,
+    "aciklama": "Cheesecake."
+  },
+  {
+    "id": 8,
+    "ad": "Kruvasan",
+    "kategori": "Atıştırmalık",
+    "fiyat": 90,
+    "aciklama": "Tereyağlı kruvasan."
+  }
+]
